@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+logs/
+.playwright/
+.pytest_cache/
+.claude/
+test_server/news_test.db
